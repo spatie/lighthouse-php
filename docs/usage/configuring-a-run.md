@@ -168,8 +168,8 @@ If you don't call this method, we'll use these options by default.
 [
     'chromeFlags' => [
         '--headless',
-        '--no-sandbox',
-],
+    ],
+]
 ```
 
 To get a hold of the default options, you can call `defaultChromeOptions()`.
